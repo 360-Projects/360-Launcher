@@ -12,29 +12,13 @@
 * :gear: Configurable startup and gameplay resolutions
 * :clipboard: Built-in launcher logs and settings
 
-## What's New in v2.0.0
+## What's New
 
-* **Xbox 360-inspired UI overhaul**
-
-  * Redesigned the launcher dashboard to closely resemble the Xbox 360 dashboard experience.
-  * Added responsive fullscreen/windowed layouts.
-  * Added Minecraft artwork to the main hero tile.
-
-* **Username Changer**
-
-  * Added a dedicated username editor.
-  * Username is stored in `username.txt` alongside `Minecraft.Client.exe`.
-  * The current username is displayed directly on the dashboard.
-
-* **Fullscreen Minecraft**
-
-  * Added a Fullscreen Minecraft setting to the launcher.
-  * The setting is stored in `options.txt` alongside `Minecraft.Client.exe`.
-  * Existing Minecraft options are preserved when modifying the setting.
-
-* **4K Resolution Support**
-
-  * Added **3840×2160** to the available startup and gameplay resolutions.
+- Updated the Settings page & UI
+- Added Controls info in Settings
+- Added Reset Default Settings button
+- Added Controller support
+- Additional fixes
 
 ## Getting Started
 
